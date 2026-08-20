@@ -152,8 +152,8 @@ function LoginPage({ onLogin }) {
 
         <div className="login-demo">
           <p>Demo Credentials:</p>
-          <p>Admin: admin@goglobal.com / password</p>
-          <p>Driver: driver@goglobal.com / password</p>
+          <p>Admin: admin@dispatch.app / password</p>
+          <p>Driver: driver@dispatch.app / password</p>
         </div>
       </div>
     </div>

@@ -9,7 +9,7 @@ https://[your-app-name].vercel.app
 ```
 
 **Login with:**
-- Email: `admin@goglobal.com`
+- Email: `admin@dispatch.app`
 - Password: `password`
 
 ---
@@ -71,7 +71,7 @@ https://[your-app-name].vercel.app
 ```
 
 **Drivers login with:**
-- Email: `driver@goglobal.com`
+- Email: `driver@dispatch.app`
 - Password: `password`
 
 They get:

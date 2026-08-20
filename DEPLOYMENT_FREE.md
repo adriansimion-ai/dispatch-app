@@ -126,8 +126,8 @@ Once deployed:
 - **Backend API**: `https://dispatch-app-backend.onrender.com`
 
 ### Demo Login
-- Admin: admin@goglobal.com / password
-- Driver: driver@goglobal.com / password
+- Admin: admin@dispatch.app / password
+- Driver: driver@dispatch.app / password
 
 ---
 

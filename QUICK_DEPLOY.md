@@ -65,8 +65,8 @@ git push -u origin main
 
 ### Step 6: Access Your App! ✨
 - [ ] **Frontend**: https://[your-app].vercel.app
-- [ ] **Admin Login**: admin@goglobal.com / password
-- [ ] **Driver Login**: driver@goglobal.com / password
+- [ ] **Admin Login**: admin@dispatch.app / password
+- [ ] **Driver Login**: driver@dispatch.app / password
 
 ---
 

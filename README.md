@@ -36,8 +36,8 @@ npm run dev  # Starts on http://localhost:5173
 Visit `http://localhost:5173` to access the app.
 
 ### Demo Credentials
-- **Admin**: admin@goglobal.com / password
-- **Driver**: driver@goglobal.com / password
+- **Admin**: admin@dispatch.app / password
+- **Driver**: driver@dispatch.app / password
 
 ## Deployment
 
